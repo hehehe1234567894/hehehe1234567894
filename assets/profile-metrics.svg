@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="10" x2="1180" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset="1" stop-color="#171923"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8B7CFF"/>
+      <stop offset="1" stop-color="#42D6C3"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="220" rx="18" fill="url(#bg)" stroke="#AEB6C9" stroke-opacity=".12"/>
+
+  <g transform="translate(28 24)">
+    <text fill="#F4F5FA" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18" font-weight="700">SYSTEM STATUS</text>
+    <text x="0" y="36" fill="#687287" font-family="monospace" font-size="12">LIVE / XIAMEN, CN</text>
+    <circle cx="16" cy="72" r="7" fill="#42D6C3" fill-opacity=".25" filter="url(#glow)">
+      <animate attributeName="r" values="7;12;7" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="16" cy="72" r="5" fill="#42D6C3">
+      <animate attributeName="opacity" values=".5;1;.5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="78" fill="#E5E7EF" font-family="monospace" font-size="14">ROBOTICS  ONLINE</text>
+
+    <circle cx="16" cy="116" r="5" fill="#8B7CFF">
+      <animate attributeName="opacity" values=".4;1;.4" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="122" fill="#E5E7EF" font-family="monospace" font-size="14">AI SYSTEMS  BUILDING</text>
+
+    <circle cx="16" cy="160" r="5" fill="#F6C177">
+      <animate attributeName="r" values="4;8;4" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="166" fill="#E5E7EF" font-family="monospace" font-size="14">OPEN SOURCE  SHIPPING</text>
+  </g>
+
+  <g transform="translate(420 24)">
+    <text fill="#AEB6C9" font-family="monospace" font-size="12" letter-spacing="2">FOCUS CHANNELS</text>
+
+    <text x="0" y="68" fill="#E5E7EF" font-family="monospace" font-size="14">Computer Vision</text>
+    <rect x="194" y="53" width="260" height="8" rx="4" fill="#252A3A"/>
+    <rect x="194" y="53" width="208" height="8" rx="4" fill="url(#accent)">
+      <animate attributeName="width" values="208;230;208" dur="5s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="0" y="112" fill="#E5E7EF" font-family="monospace" font-size="14">Agent Systems</text>
+    <rect x="194" y="97" width="260" height="8" rx="4" fill="#252A3A"/>
+    <rect x="194" y="97" width="174" height="8" rx="4" fill="url(#accent)">
+      <animate attributeName="width" values="174;205;174" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="0" y="156" fill="#E5E7EF" font-family="monospace" font-size="14">Systems Engineering</text>
+    <rect x="194" y="141" width="260" height="8" rx="4" fill="#252A3A"/>
+    <rect x="194" y="141" width="232" height="8" rx="4" fill="url(#accent)">
+      <animate attributeName="width" values="232;246;232" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g transform="translate(980 24)">
+    <circle cx="74" cy="74" r="58" stroke="#AEB6C9" stroke-opacity=".16" stroke-width="10"/>
+    <circle cx="74" cy="74" r="58" stroke="url(#accent)" stroke-width="10" stroke-linecap="round" stroke-dasharray="118 247" transform="rotate(-90 74 74)">
+      <animateTransform attributeName="transform" type="rotate" from="-90 74 74" to="270 74 74" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <text x="74" y="70" fill="#F4F5FA" text-anchor="middle" font-family="monospace" font-size="18" font-weight="700">ONLINE</text>
+    <text x="74" y="92" fill="#687287" text-anchor="middle" font-family="monospace" font-size="11">BUILD LOOP</text>
+  </g>
+</svg>

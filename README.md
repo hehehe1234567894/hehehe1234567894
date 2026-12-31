@@ -1,12 +1,13 @@
 <div align="center">
   <img src="assets/profile-banner.svg" alt="MIEW — Robotics, AI and Systems" width="100%">
   <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=42D6C3&center=true&vCenter=true&width=700&height=38&lines=机器人视觉与控制;Building+AI+infrastructure;Rust+%C2%B7+Python+%C2%B7+C%2B%2B" alt="Animated introduction">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=42D6C3&center=true&vCenter=true&width=760&height=42&lines=机器人视觉与控制;构建可落地的+AI+基础设施;Rust+%C2%B7+Python+%C2%B7+C%2B%2B;让智能运行在真实世界" alt="Animated introduction">
   <p><strong>把智能带进真实世界。</strong><br>Robotics · Computer Vision · AI Infrastructure · Systems Engineering</p>
   <p>
     <a href="https://github.com/hehehe1234567894?tab=repositories"><img src="https://img.shields.io/badge/OPEN_SOURCE-探索项目-8B7CFF?style=flat-square&labelColor=171923" alt="Explore projects"></a>
     <img src="https://img.shields.io/badge/BASED_IN-Xiamen%2C%20China-42D6C3?style=flat-square&labelColor=171923" alt="Based in Xiamen, China">
     <img src="https://img.shields.io/github/followers/hehehe1234567894?style=flat-square&color=F6C177&labelColor=171923&label=FOLLOWERS" alt="GitHub followers">
+    <img src="https://komarev.com/ghpvc/?username=hehehe1234567894&style=flat-square&label=PROFILE+VIEWS&color=8B7CFF&labelColor=171923" alt="Profile views">
   </p>
 </div>
 
@@ -45,16 +46,21 @@
 ### 04 / 最近在做
 
 ```text
-视觉与机器人控制  ━━━━━━━━━━━━━━━━━━●━━  ongoing
-Agent 工具与基础设施 ━━━━━━━━━━━━━━━●━━━  building
-Rust / 系统工程     ━━━━━━━━━━━━━━●━━━━━━  learning by shipping
+视觉与机器人控制  ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱  BUILDING
+Agent 工具与基础设施 ▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱  SHIPPING
+Rust / 系统工程     ▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱  LEARNING
 ```
 
 ### 05 / 实时动态
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hehehe1234567894&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B7CFF&icon_color=42D6C3&text_color=AEB6C9&include_all_commits=true" alt="GitHub activity stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hehehe1234567894&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B7CFF&text_color=AEB6C9" alt="Top languages">
+  <img src="assets/profile-metrics.svg" alt="Live profile system status" width="100%">
+</p>
+
+<p align="center">
+  <img alt="GitHub followers" src="https://img.shields.io/github/followers/hehehe1234567894?style=for-the-badge&label=FOLLOWERS&color=8B7CFF&labelColor=171923">
+  <img alt="Public repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fhehehe1234567894&query=%24.public_repos&style=for-the-badge&label=PUBLIC%20REPOS&color=42D6C3&labelColor=171923">
+  <a href="https://github.com/hehehe1234567894?tab=stars"><img alt="GitHub stars" src="https://img.shields.io/badge/STARS-Explore-42D6C3?style=for-the-badge&logo=github&logoColor=F4F5FA&labelColor=171923"></a>
 </p>
 
 ### 06 / 贡献轨迹
