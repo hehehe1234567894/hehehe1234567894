@@ -1,6 +1,7 @@
 <div align="center">
   <img src="assets/profile-banner.svg" alt="MIEW — Robotics, AI and Systems" width="100%">
   <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=42D6C3&center=true&vCenter=true&width=700&height=38&lines=机器人视觉与控制;Building+AI+infrastructure;Rust+%C2%B7+Python+%C2%B7+C%2B%2B" alt="Animated introduction">
   <p><strong>把智能带进真实世界。</strong><br>Robotics · Computer Vision · AI Infrastructure · Systems Engineering</p>
   <p>
     <a href="https://github.com/hehehe1234567894?tab=repositories"><img src="https://img.shields.io/badge/OPEN_SOURCE-探索项目-8B7CFF?style=flat-square&labelColor=171923" alt="Explore projects"></a>
@@ -49,7 +50,14 @@ Agent 工具与基础设施 ━━━━━━━━━━━━━━━●━�
 Rust / 系统工程     ━━━━━━━━━━━━━━●━━━━━━  learning by shipping
 ```
 
-### 05 / GitHub 活动
+### 05 / 实时动态
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hehehe1234567894&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B7CFF&icon_color=42D6C3&text_color=AEB6C9&include_all_commits=true" alt="GitHub activity stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hehehe1234567894&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B7CFF&text_color=AEB6C9" alt="Top languages">
+</p>
+
+### 06 / 贡献轨迹
 
 <p align="center">
   <picture>
