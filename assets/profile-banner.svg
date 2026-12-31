@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="20" x2="1140" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111827"/>
+      <stop offset=".58" stop-color="#171923"/>
+      <stop offset="1" stop-color="#17252C"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="700" y1="55" x2="1060" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B7CFF" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#42D6C3" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="745" y1="245" x2="1060" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#42D6C3" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#42D6C3" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8B7CFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#B8C0D4" stroke-opacity=".07"/>
+    </pattern>
+    <filter id="blur" x="680" y="-40" width="580" height="440" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="38"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <ellipse cx="956" cy="170" rx="208" ry="145" fill="url(#glow)" fill-opacity=".16" filter="url(#blur)"/>
+  <path d="M700 286 1200 66" stroke="url(#beam)" stroke-width="2"/>
+  <path d="M730 318 1200 111" stroke="url(#beam)" stroke-opacity=".55"/>
+  <circle cx="965" cy="174" r="116" stroke="#A8B2C8" stroke-opacity=".16"/>
+  <circle cx="965" cy="174" r="84" stroke="url(#glow)" stroke-opacity=".75" stroke-width="1.5" stroke-dasharray="3 8"/>
+  <circle cx="965" cy="174" r="53" fill="#171923" fill-opacity=".8" stroke="url(#glow)" stroke-width="2"/>
+  <path d="M943 171h44m-22-22v44" stroke="#42D6C3" stroke-opacity=".8"/>
+  <circle cx="965" cy="174" r="10" fill="#42D6C3"/>
+  <circle cx="965" cy="58" r="5" fill="#8B7CFF"/>
+  <circle cx="1068" cy="235" r="5" fill="#42D6C3"/>
+  <circle cx="866" cy="225" r="4" fill="#F6C177"/>
+  <path d="m1048 92 44-24m-44 24 19 47m-19-47-45 20" stroke="#B8C0D4" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1048" cy="92" r="9" fill="#171923" stroke="#8B7CFF" stroke-width="3"/>
+  <circle cx="1092" cy="68" r="6" fill="#171923" stroke="#42D6C3" stroke-width="3"/>
+  <circle cx="1067" cy="139" r="6" fill="#171923" stroke="#42D6C3" stroke-width="3"/>
+  <circle cx="1003" cy="112" r="6" fill="#171923" stroke="#F6C177" stroke-width="3"/>
+  <rect x="68" y="64" width="42" height="3" rx="1.5" fill="#42D6C3"/>
+  <text x="68" y="118" fill="#F4F5FA" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="54" font-weight="700" letter-spacing="2">MIEW</text>
+  <text x="70" y="158" fill="#AEB6C9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="17" letter-spacing="4">ROBOTICS  ×  AI  ×  SYSTEMS</text>
+  <text x="70" y="218" fill="#E5E7EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="500">把智能带进真实世界。</text>
+  <text x="70" y="250" fill="#8E97AC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="15">Computer vision, intelligent machines &amp; open-source tools</text>
+  <text x="70" y="316" fill="#687287" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" letter-spacing="2">XIAMEN, CHINA  ·  BUILDING IN PUBLIC</text>
+  <path d="M68 282h22m-11-11v22" stroke="#8B7CFF" stroke-width="1.5"/>
+</svg>
