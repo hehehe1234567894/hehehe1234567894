@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 156" width="580" height="156" role="img" aria-label="PennyWise — Personal finance &amp; expense tracking utility">
+  <defs>
+    <linearGradient id="bg-04" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141a22"/>
+      <stop offset="100%" stop-color="#10151c"/>
+    </linearGradient>
+    <linearGradient id="top-accent-04" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d8cbb4" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#d8cbb4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d8cbb4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="border-sheen-04" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8cbb4" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#f2ede2" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#a89b86" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .beam-04 {
+      animation: orbit-beam-04 11.0s linear -5.4s infinite;
+    }
+    @keyframes orbit-beam-04 {
+      from { stroke-dashoffset: 0; }
+      to   { stroke-dashoffset: -1450.8; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .beam-04 { animation: none; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="579" height="155" rx="10" fill="url(#bg-04)" stroke="#2a313c" stroke-width="1"/>
+  <!-- Top hairline accent with delicate shimmer -->
+  <rect x="26" y="0.5" width="215" height="1.2" fill="url(#top-accent-04)">
+    <animate attributeName="opacity" values="0.45;0.95;0.45" dur="5.5s" begin="-5.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Flowing champagne-silver perimeter stroke -->
+  <rect class="beam-04" x="0.5" y="0.5" width="579" height="155" rx="10" fill="none"
+        stroke="url(#border-sheen-04)" stroke-width="1.25" stroke-linecap="round"
+        stroke-dasharray="185 1265.8" opacity="0.74">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1450.8" dur="11.0s" begin="-5.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.45;0.82;0.45" dur="11.0s" begin="-5.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="28" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1.4" fill="#9a8f7d">04</text>
+  <text x="550" y="39" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#636d7b">↗</text>
+
+  <text x="28" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.2" fill="#e6edf3">PennyWise</text>
+  <text x="28" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Personal finance &amp; expense tracking utility</text>
+
+  <circle cx="33" cy="130" r="4" fill="#d4b44a" opacity="0.88"/>
+  <text x="45" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#7d8590">JavaScript</text>
+</svg>

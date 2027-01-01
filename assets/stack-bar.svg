@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" role="img" aria-label="STM32 / Embedded, Robotics, Rust, Python, TypeScript, LLM Tooling">
+  <defs>
+    <linearGradient id="stack-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d8cbb4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#f2ede2" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#d8cbb4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="stack-clip">
+      <rect x="0.5" y="0.5" width="1199" height="59" rx="8"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="59" rx="8" fill="#10151c" stroke="#262d37" stroke-width="1"/>
+  <!-- Subtle horizontal light sweep along the top edge -->
+  <g clip-path="url(#stack-clip)">
+    <rect x="-360" y="0" width="360" height="1.5" fill="url(#stack-top)">
+      <animate attributeName="x" from="-360" to="1200" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="100.0" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="0.9" fill="#9aa4b2">STM32 / Embedded</text>
+  <circle cx="200.0" cy="31" r="1.7" fill="#b8aa92" opacity="0.7">
+    <animate attributeName="opacity" values="0.32;0.92;0.32" dur="4.8s" begin="0.0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="300.0" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="0.9" fill="#9aa4b2">Robotics</text>
+  <circle cx="400.0" cy="31" r="1.7" fill="#b8aa92" opacity="0.7">
+    <animate attributeName="opacity" values="0.32;0.92;0.32" dur="4.8s" begin="-0.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="500.0" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="0.9" fill="#9aa4b2">Rust</text>
+  <circle cx="600.0" cy="31" r="1.7" fill="#b8aa92" opacity="0.7">
+    <animate attributeName="opacity" values="0.32;0.92;0.32" dur="4.8s" begin="-1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="700.0" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="0.9" fill="#9aa4b2">Python</text>
+  <circle cx="800.0" cy="31" r="1.7" fill="#b8aa92" opacity="0.7">
+    <animate attributeName="opacity" values="0.32;0.92;0.32" dur="4.8s" begin="-2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="900.0" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="0.9" fill="#9aa4b2">TypeScript</text>
+  <circle cx="1000.0" cy="31" r="1.7" fill="#b8aa92" opacity="0.7">
+    <animate attributeName="opacity" values="0.32;0.92;0.32" dur="4.8s" begin="-3.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1100.0" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="0.9" fill="#9aa4b2">LLM Tooling</text>
+</svg>
