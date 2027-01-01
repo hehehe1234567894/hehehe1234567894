@@ -1,67 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#101522"/>
-      <stop offset=".62" stop-color="#171923"/>
-      <stop offset="1" stop-color="#122329"/>
+      <stop stop-color="#10131C"/>
+      <stop offset=".62" stop-color="#121722"/>
+      <stop offset="1" stop-color="#101B21"/>
     </linearGradient>
-    <linearGradient id="accent" x1="700" y1="40" x2="1080" y2="230" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8B7CFF"/>
-      <stop offset="1" stop-color="#42D6C3"/>
+    <linearGradient id="accent" x1="660" y1="30" x2="1140" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9A8CFF"/>
+      <stop offset=".55" stop-color="#72CFC8"/>
+      <stop offset="1" stop-color="#D5B7FF"/>
     </linearGradient>
-    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(0 145 -205 0 960 130)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#42D6C3" stop-opacity=".18"/>
-      <stop offset="1" stop-color="#42D6C3" stop-opacity="0"/>
+    <radialGradient id="aurora" cx="0" cy="0" r="1" gradientTransform="matrix(0 144 -292 0 940 125)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#42D6C3" stop-opacity=".2"/>
+      <stop offset=".48" stop-color="#8B7CFF" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#121722" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#B8C0D4" stroke-opacity=".055"/>
-    </pattern>
-    <filter id="blur" x="700" y="-80" width="520" height="420" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+    <filter id="soft" x="600" y="-80" width="650" height="420" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
       <feGaussianBlur stdDeviation="28"/>
     </filter>
+    <linearGradient id="fade" x1="620" y1="130" x2="1200" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72CFC8" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#72CFC8" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#B79AFF" stop-opacity="0"/>
+    </linearGradient>
   </defs>
 
   <rect width="1200" height="260" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="260" rx="22" fill="url(#grid)"/>
-  <ellipse cx="960" cy="130" rx="205" ry="145" fill="url(#halo)" filter="url(#blur)">
-    <animate attributeName="opacity" values=".65;1;.65" dur="6s" repeatCount="indefinite"/>
-  </ellipse>
-  <path d="M700 220 1200 42" stroke="url(#accent)" stroke-opacity=".2">
-    <animate attributeName="stroke-opacity" values=".08;.38;.08" dur="5s" repeatCount="indefinite"/>
+  <ellipse id="aurora" cx="940" cy="125" rx="292" ry="144" fill="url(#aurora)" filter="url(#soft)" opacity=".9"/>
+
+  <path d="M620 260C760 150 720 24 916 48S1085 188 1200 24" stroke="url(#accent)" stroke-opacity=".17" stroke-width="1.2"/>
+  <path d="M700 270C830 190 796 70 958 82S1108 175 1200 66" stroke="url(#accent)" stroke-opacity=".12" stroke-width="1"/>
+  <path id="wave-highlight" d="M620 260C760 150 720 24 916 48S1085 188 1200 24" stroke="url(#fade)" stroke-width="2" stroke-linecap="round" stroke-dasharray="110 850" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" values="0;-960" dur="5s" repeatCount="indefinite"/>
   </path>
 
-  <circle cx="960" cy="130" r="91" stroke="#AEB6C9" stroke-opacity=".12"/>
-  <circle cx="960" cy="130" r="66" stroke="url(#accent)" stroke-width="1.5" stroke-dasharray="3 8" opacity=".8">
-    <animateTransform attributeName="transform" type="rotate" from="0 960 130" to="360 960 130" dur="24s" repeatCount="indefinite"/>
-  </circle>
-  <path id="radar-cone" d="M960 130 960 39A91 91 0 0 1 1004 50Z" fill="#42D6C3" fill-opacity=".12"/>
-  <path id="radar-beam" d="M960 130 960 39" stroke="#42D6C3" stroke-width="2" stroke-opacity=".8">
-    <animateTransform attributeName="transform" type="rotate" from="0 960 130" to="360 960 130" dur="4s" repeatCount="indefinite"/>
-  </path>
-  <circle cx="960" cy="130" r="40" fill="#151A26" stroke="url(#accent)" stroke-width="2">
-    <animate attributeName="r" values="40;44;40" dur="4s" repeatCount="indefinite"/>
-  </circle>
-  <path d="M943 130h34m-17-17v34" stroke="#42D6C3" stroke-opacity=".65"/>
-  <circle cx="960" cy="130" r="7" fill="#42D6C3">
-    <animate attributeName="opacity" values=".5;1;.5" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
+  <circle id="particle-a" cx="760" cy="150" r="3" fill="#8B7CFF" opacity=".85"/>
+  <circle id="particle-b" cx="916" cy="48" r="2.5" fill="#72CFC8" opacity=".9"/>
+  <circle id="particle-c" cx="1085" cy="188" r="2" fill="#D5B7FF" opacity=".75"/>
 
-  <circle cx="960" cy="39" r="4" fill="#8B7CFF">
-    <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/>
+  <circle cx="72" cy="50" r="3.5" fill="#72CFC8">
+    <animate attributeName="opacity" values=".35;1;.35" dur="2.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1041" cy="172" r="4" fill="#42D6C3">
-    <animate attributeName="opacity" values=".3;1;.3" dur="3.6s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="883" cy="181" r="3.5" fill="#F6C177">
-    <animate attributeName="r" values="3;5;3" dur="4.2s" repeatCount="indefinite"/>
-  </circle>
-
-  <rect x="68" y="48" width="7" height="7" rx="3.5" fill="#42D6C3">
-    <animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/>
+  <text x="86" y="54" fill="#8E97AC" font-family="monospace" font-size="11" letter-spacing="2.4">ENGINEER  ·  OPEN SOURCE</text>
+  <text x="68" y="126" fill="#F4F5FA" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="66" font-weight="700" letter-spacing="1">MIEW</text>
+  <rect x="70" y="148" width="82" height="2" rx="1" fill="url(#accent)">
+    <animate attributeName="width" values="42;82;42" dur="4s" repeatCount="indefinite"/>
   </rect>
-  <text x="86" y="55" fill="#8E97AC" font-family="monospace" font-size="12" letter-spacing="2">BUILDING IN PUBLIC</text>
-  <text x="68" y="120" fill="#F4F5FA" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="58" font-weight="700" letter-spacing="2">MIEW</text>
-  <text x="70" y="151" fill="#AEB6C9" font-family="monospace" font-size="14" letter-spacing="3">ROBOTICS  ·  AI  ·  SYSTEMS</text>
-  <text x="70" y="192" fill="#E5E7EF" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="21" font-weight="500">Bringing intelligence into the real world.</text>
-  <text x="70" y="220" fill="#8E97AC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="14">Computer vision, intelligent machines &amp; open-source tools</text>
+  <text x="70" y="186" fill="#D7DBE5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="18" font-weight="500">Robotics  ·  AI  ·  Systems</text>
+  <text x="70" y="216" fill="#8992A5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="14">Building intelligence for the real world.</text>
 </svg>
