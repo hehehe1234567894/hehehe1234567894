@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="MIEW — Robotics, AI and Systems" width="100%">
+  <img src="assets/profile-banner.gif" alt="MIEW — animated robotics and AI banner" width="100%">
   <p><strong>把智能带进真实世界。</strong><br>机器人视觉 · AI 系统 · 开源工具</p>
   <p>
     <img alt="Rust" src="https://img.shields.io/badge/Rust-171923?style=flat-square&logo=rust&logoColor=E6A97B">
