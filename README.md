@@ -21,25 +21,9 @@
 
 ## 01 · FOCUS
 
-<table>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <img src="assets/icons/vision.png" width="64" alt="Radar reticle icon"><br><br>
-      <b>MACHINE VISION</b><br>
-      <sub>单目视觉 · 目标检测<br>机器人感知与定位</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="assets/icons/agents.png" width="64" alt="Connected agent network icon"><br><br>
-      <b>AGENT SYSTEMS</b><br>
-      <sub>多 Agent 协作 · 工具链<br>远程执行与任务编排</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="assets/icons/open-source.png" width="64" alt="Orbital icon"><br><br>
-      <b>OPEN SOURCE</b><br>
-      <sub>可部署的开源工具<br>从原型到真实系统</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/focus-panel.png" alt="Focus areas — Machine Vision: monocular vision, object detection and robot perception; Agent Systems: multi-agent collaboration and remote execution; Open Source: deployable tools from prototype to real systems" width="100%">
+</p>
 
 ## 02 · SELECTED REPOSITORIES
 
